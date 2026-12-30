@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rishiraj Karn portfolio</title>
+<meta name="description" content="Rishiraj Karn, final-semester M.Sc. Data Science and Management student at IIT Ropar and IIM Amritsar. Projects in SQL, Python, R, Tableau and machine learning. Can join in February 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#10242b;--deep:#0b1a20;--lift:#18343d;--ink:#eef3f1;--soft:#a9bcbf;--line:#35525a;--cream:#f7e3b8;--teal:#7fc4c0;--mid:#5b7f88;--gold:#f0b650}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.1;color:var(--cream);margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}strong{font-weight:600}
+a{color:#8ed0cb;text-underline-offset:4px}a:hover{color:var(--cream)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}.in{max-width:1180px;margin:auto}
+.soft{color:var(--soft);font-size:15px}.links{display:flex;flex-wrap:wrap;gap:4px 24px}.links a{padding:10px 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--deep);padding:0 max(5vw,20px)}
+.top .in{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:60px}
+.top b{font:400 21px "DM Serif Display",Georgia,serif;color:var(--cream);white-space:nowrap}
+.top nav{display:flex;gap:clamp(14px,3vw,30px)}.top nav a{color:var(--ink);text-decoration:none;padding:12px 0;font-size:16px}.top nav a:hover{color:var(--gold)}
+@media(max-width:460px){.top b{display:none}.top nav{flex:1;justify-content:space-between}}
+</style>
+<header class="top"><div class="in"><b>Rishiraj Karn</b><nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+
+<main>
+<style>
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.hero h1{font-size:clamp(52px,8vw,96px);line-height:.98}
+.hero .lead{font-size:clamp(18px,1.7vw,21px);margin-top:24px;max-width:36ch}
+.join{color:var(--gold);font-weight:600;margin-top:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{background:var(--gold);color:#10242b;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:4px}.btn:hover{background:var(--cream);color:#10242b}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--mid)}.btn.alt:hover{color:var(--cream);box-shadow:inset 0 0 0 1.5px var(--cream)}
+.cal{margin:0;display:grid;gap:22px}.cal .m{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.cal .m span:first-child{font:400 24px "DM Serif Display",Georgia,serif}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.days i{height:clamp(18px,2.3vw,28px);background:var(--mid);border-radius:2px}.mar i{background:var(--teal)}.mar i:nth-child(n+29){background:var(--gold)}
+.cal figcaption{font-size:16px;line-height:1.5}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero"><div class="in">
+<div>
+<h1>Rishiraj Karn</h1>
+<p class="lead">Final-semester M.Sc. Data Science and Management student at IIT Ropar and IIM Amritsar, with a statistics background. I turn data into business decisions.</p>
+<p class="join">Can join in February 2027. Open to data analyst, business analyst and data scientist roles.</p>
+<div class="btns"><a class="btn" href="#projects">See my projects</a><a class="btn alt" href="#contact">Contact me</a></div>
+</div>
+<figure class="cal">
+<div><div class="m"><span>February</span><span>₹17.01 Cr recovered</span></div><div class="days" id="feb" role="img" aria-label="28 days"></div></div>
+<div><div class="m"><span>March</span><span>₹18.89 Cr recovered</span></div><div class="days mar" id="mar" role="img" aria-label="31 days, three more than February"></div></div>
+<figcaption>Recovery “grew 11%”. The <strong style="color:var(--gold)">three extra days</strong> explain it: per day, the change was only 0.3%. <a href="#recovery">Read the project</a></figcaption>
+</figure>
+</div></section>
+
+<style>
+.dark{background:var(--deep)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
+.proj~.proj{margin-top:clamp(56px,8vw,104px)}.head{margin-bottom:clamp(36px,5vw,60px)}
+.txt{display:grid;gap:16px}.txt h3{font-size:clamp(26px,3vw,34px)}
+.side{display:grid;gap:26px}.side>a{display:block;border-radius:6px;overflow:hidden}
+.bars{display:grid;gap:12px;margin:0}.bars figcaption{font-weight:600}
+.b{display:grid;grid-template-columns:minmax(0,1fr) 62px;gap:2px 12px;align-items:center;font-size:16px;line-height:1.4}.b span{grid-column:1/-1}.b div{height:18px;border-radius:2px;background:var(--mid)}.b.t div{background:var(--teal)}.b.g div{background:var(--gold)}.b b{font-weight:600;text-align:right}
+@media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dark" id="projects"><div class="in">
+<div class="head"><h2>Projects</h2></div>
+
+<article class="proj" id="recovery">
+<div class="txt"><h3>Was the 11% growth in recovery real?</h3><p class="soft">Collections recovery analytics. Python, SQL, Tableau</p>
+<p>Leadership reported recovery up 11% month on month and had ₹10 Cr to invest. I cleaned 17 raw tables, rebuilt the metrics and re-checked the headline figures separately in SQL.</p>
+<p><strong>Finding:</strong> March simply had three more days than February. Per day, recovery rose 0.3%, which is within normal variation.</p>
+<p><strong>Recommendation:</strong> release the money in stages and run a randomised test first, with about 11,015 accounts per group.</p>
+<p class="soft">Synthetic case data, January to August 2026.</p>
+<div class="links"><a href="https://github.com/Rishi1106-Data/collections-recovery-analytics">View on GitHub</a></div></div>
+<div class="side"><img src="recovery.jpg" width="1200" height="850" alt="Tableau dashboard of collections recovery with KPI cards and monthly trends"></div>
+</article>
+
+<style>
+.flow{margin:0;padding:0;list-style:none;display:grid;gap:26px}.flow li{position:relative;background:var(--lift);border-radius:6px;padding:14px 18px;line-height:1.45}
+.flow li+li::before{content:"";position:absolute;left:28px;top:-26px;height:26px;width:2px;background:var(--mid)}
+.flow b{display:block;font-weight:600;color:var(--teal)}.flow .end{background:var(--gold);color:#10242b}.flow .end b{color:#10242b}
+</style>
+<article class="proj" id="shl">
+<div class="txt"><h3>Matching hiring tests to jobs with AI</h3><p class="soft">SHL assessment recommender, personal project. Python, FastAPI, FAISS, Llama 3.1</p>
+<p>Recruiters have hundreds of SHL assessments to choose from. I built a chat-based tool that reads a request in plain language and suggests the tests that suit the role.</p>
+<p><strong>How it works:</strong> it combines a language model with search by meaning (RAG) across more than 377 assessments, so results come from the real catalogue.</p>
+<p><strong>What it handles:</strong> structured job details or free text, follow-up questions, and off-topic or manipulative prompts, which it rejects.</p>
+<div class="links"><a href="https://github.com/Rishi1106-Data/SHL-ai-agent-">View on GitHub</a></div></div>
+<ol class="flow" aria-label="How the recommender works">
+<li><b>Recruiter asks</b>“Role: Data Scientist. Experience: 3 years.”</li>
+<li><b>Llama 3.1 reads the request</b>Finds the role and what the recruiter needs</li>
+<li><b>FAISS searches by meaning</b>Compares it with 377+ assessments</li>
+<li class="end"><b>Ranked suggestions</b>For example, “Data Science (New)”</li>
+</ol>
+</article>
+
+<article class="proj">
+<div class="txt"><h3>Which borrowers are likely to default?</h3><p class="soft">Loan repayment analysis. MySQL, Python, Excel</p>
+<p>I analysed 12.95 million loan instalments in MySQL, using window functions to build late-payment buckets, roll rates, cure rates and a borrower watchlist.</p>
+<p><strong>Finding:</strong> after a payment 1 to 30 days late, 51.5% of next instalments are on time. After 31 to 60 days, only 3.9% are.</p>
+<p><strong>Use:</strong> contact borrowers before day 30. Past lateness separates risk groups, but is too weak to use alone.</p>
+<div class="links"><a href="https://github.com/Rishi1106-Data/loan-repayment-collections-analysis">View on GitHub</a></div></div>
+<figure class="bars"><figcaption>Default rate by past repayment</figcaption>
+<div class="b"><span>Always on time</span><div style="width:63.5%"></div><b>6.79%</b></div>
+<div class="b"><span>Late on under 1 in 10 instalments</span><div style="width:73.2%"></div><b>7.82%</b></div>
+<div class="b t"><span>Late on 1 in 10 or more</span><div style="width:99.7%"></div><b>10.66%</b></div>
+<div class="b t"><span>Ever more than 30 days late</span><div style="width:100%"></div><b>10.69%</b></div>
+<p class="soft">Home Credit data, Kaggle.</p></figure>
+</article>
+
+<article class="proj">
+<div class="txt"><h3>Which employees leave, and why?</h3><p class="soft">HR attrition dashboard. Tableau, Python, logistic regression</p>
+<p>An interactive dashboard with 5 KPIs and 8 views, backed by significance tests on 1,470 employee records. It compares rates, not raw counts.</p>
+<p><strong>Finding:</strong> overtime is the strongest driver, with about 5 times the odds of leaving. Among entry-level staff on overtime, 52.6% left, against a company average of 16.1%.</p>
+<p><strong>Recommendation:</strong> limit overtime for entry-level staff first.</p>
+<p class="soft">IBM HR sample data (fictional company).</p>
+<div class="links"><a href="https://public.tableau.com/app/profile/rishiraj.karn/viz/HRAttritionAnalyticsDashboard_17969074502830/HRAttritionDashboard">Open the live dashboard</a><a href="https://github.com/Rishi1106-Data/HR-Attrition-Analytics">View on GitHub</a></div></div>
+<div class="side"><img loading="lazy" src="hr.jpg" width="1400" height="1050" alt="Tableau HR attrition dashboard with KPI cards and attrition rates by group"></div>
+</article>
+
+<article class="proj">
+<div class="txt"><h3>Filling gaps in weather-sensor data</h3><p class="soft">Internship at ANNAM AI. Python, machine learning, AWS, Tableau</p>
+<p>Weather stations should report every 5 minutes, but readings go missing. I built a pipeline for a network of 183 devices that picks a method by gap length, labels every filled value and leaves doubtful ones empty.</p>
+<p><strong>Result:</strong> deployed on the company’s AWS account as a weekly scheduled job. On the test sensor, 99.5% of 6,406 missing readings were filled.</p>
+<p><strong>Accuracy:</strong> R² above 0.98 for temperature, humidity and pressure on hidden gaps. Wind speed could not be predicted reliably.</p>
+<div class="links"><a href="https://public.tableau.com/app/profile/rishiraj.karn/viz/IoTWeather-SensorGap-FillingDashboard/1_SensorNetworkOverview">Open the live dashboard</a><a href="https://github.com/Rishi1106-Data/iot-gap-filling-pipeline">View on GitHub</a></div></div>
+<div class="side"><img loading="lazy" src="iot.jpg" width="1300" height="850" alt="Tableau dashboard showing sensor temperature over time, coloured by how each reading was filled"></div>
+</article>
+
+<article class="proj">
+<div class="txt"><h3>Forecasting tourist traffic in Himachal</h3><p class="soft">Dissertation project. Python, clustering, time series, Tableau</p>
+<p>I segmented 12 districts by tourism pressure, flagged unusual months and forecast daily demand from 100,000 vehicle records.</p>
+<p><strong>Finding:</strong> modelling the yearly season cut average forecast error from 53.7% to 19.3%. Repeating last year’s value did as well, so I recommend blending the two (17.4%).</p>
+<p class="soft">Simulated data, 9 rolling 60-day tests.</p>
+<div class="links"><a href="https://public.tableau.com/app/profile/rishiraj.karn/viz/HimachalPradeshTourist-VehicleAnalysisSimulatedData/1_DistrictOverview">Open the live dashboard</a><a href="https://github.com/Rishi1106-Data/Himachal-tourism-analytics">View on GitHub</a></div></div>
+<div class="side"><img loading="lazy" src="himachal.jpg" width="1300" height="850" alt="Tableau dashboard with a map of Himachal districts and tourist volume by district"></div>
+</article>
+</div></section>
+
+<style>.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px)}.two>div{display:grid;gap:14px;align-content:start}@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}.lift{background:var(--lift)}</style>
+<section class="band lift"><div class="in two">
+<div><h3>Testing business beliefs with data</h3><p class="soft">Hypothesis testing in R</p><p>30 tests on 10,560 records across hospital costs, customer churn and B2B sales. Customers 6 to 14 months in churn at 7.2%, against 1.6% for new ones, so retention effort should start there.</p><div class="links"><a href="https://github.com/Rishi1106-Data/business-hypothesis-testing-R">View on GitHub</a></div></div>
+<figure class="bars"><figcaption>Customers who churned, by time with the company</figcaption>
+<div class="b"><span>New customers</span><div style="width:22.2%"></div><b>1.6%</b></div>
+<div class="b g"><span>6 to 14 months</span><div style="width:100%"></div><b>7.2%</b></div></figure>
+</div></section>
+
+<style>dl{margin:0;display:grid;gap:18px}dt{font-weight:600;color:var(--gold)}dd{margin:0}.two h2{margin-bottom:12px}</style>
+<section class="band"><div class="in two">
+<div id="skills"><h2>Skills</h2><dl>
+<div><dt>Analysis</dt><dd>SQL (MySQL), Python (pandas), R, Excel</dd></div>
+<div><dt>Dashboards</dt><dd>Tableau, KPI design</dd></div>
+<div><dt>Statistics</dt><dd>Hypothesis testing, regression, experiment design, forecasting</dd></div>
+<div><dt>Machine learning</dt><dd>scikit-learn, XGBoost, LightGBM, retrieval-based AI, AWS deployment</dd></div></dl></div>
+<div id="about"><h2>About</h2><dl>
+<div><dt>M.Sc. Data Science and Management</dt><dd>IIT Ropar and IIM Amritsar. Final semester, ends February 2027.</dd></div>
+<div><dt>Undergraduate degree</dt><dd>Statistics</dd></div>
+<div><dt>Co-Head, NEP SAARTHI, IIT Ropar</dt><dd>Team of 8, 10 workshops, 600 students reached.</dd></div>
+<div><dt>Volunteer teacher, Pehchan Ek Safar</dt><dd>Taught 25 students.</dd></div></dl></div>
+</div></section>
+</main>
+
+<style>footer{background:var(--gold);color:#10242b}footer h2{color:#10242b}footer a{color:#10242b;font-weight:600}footer a:hover{color:#35525a}footer .in{display:grid;gap:14px}.mail{font-size:clamp(18px,3vw,28px);overflow-wrap:anywhere}footer :focus-visible{outline-color:#10242b}</style>
+<footer class="band" id="contact"><div class="in"><h2>Let’s talk</h2><p>I can join in February 2027.</p><a class="mail" href="mailto:rishirajkarn938@gmail.com">rishirajkarn938@gmail.com</a><div class="links"><a href="https://www.linkedin.com/in/rishi1106">LinkedIn</a><a href="https://github.com/Rishi1106-Data">GitHub</a><a href="https://public.tableau.com/app/profile/rishiraj.karn">Tableau Public</a></div></div></footer>
+<script>
+{for(const [id,n] of [['feb',28],['mar',31]])document.getElementById(id).innerHTML='<i></i>'.repeat(n)}
+</script>
+</body>
+</html>
